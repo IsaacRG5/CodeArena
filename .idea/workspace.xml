@@ -5,7 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="b0a876e7-7437-45af-bb66-d911ce2bf079" name="Changes" comment="feat: agregar controladores de Reto y Participacion&#10;&#10;- RetoController: crear reto, con validación @Future en la fecha límite&#10;- ParticipacionController: aceptar reto, enviar solución, aprobar y rechazar&#10;- El usuario se obtiene del JWT (Authentication), nunca del cuerpo de la petición&#10;- Aprobar/rechazar restringido a ADMIN con @PreAuthorize&#10;- Habilitar @EnableMethodSecurity en SecurityConfig">
+      <change afterPath="$PROJECT_DIR$/.idea/CodeArena.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Backend/docker-compose.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/Backend/docker-compose.yaml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -66,61 +69,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.036146608096016" />
-      <entry key="MS500" value="1.5548125581082786" />
-      <entry key="S2" value="2.433091952510197" />
-      <entry key="S5" value="3.3485907544108655" />
-      <entry key="S10" value="3.991761368679722" />
-      <entry key="S30" value="4.611258158051747" />
-      <entry key="S60" value="4.8413055381498316" />
-      <entry key="M2" value="5.4598657929943535" />
-      <entry key="M5" value="9.492817261290762" />
-      <entry key="M10" value="18.684335499401907" />
-      <entry key="M15" value="27.763374374229222" />
-      <entry key="M30" value="51.97746420039962" />
-      <entry key="H1" value="88.69453040875712" />
-      <entry key="H2" value="144.06151724905115" />
-      <entry key="H4" value="251.36380631822868" />
-      <entry key="D1" value="905.2496254550499" />
-      <entry key="W1" value="1274.7701953135097" />
+      <entry key="MS100" value="1.7744414892939848" />
+      <entry key="MS500" value="2.4668696402918147" />
+      <entry key="S2" value="3.3979321605089434" />
+      <entry key="S5" value="4.329150447886039" />
+      <entry key="S10" value="4.980157379566823" />
+      <entry key="S30" value="5.606785535705107" />
+      <entry key="S60" value="5.838957091833736" />
+      <entry key="M2" value="6.458541381949684" />
+      <entry key="M5" value="10.491896117252839" />
+      <entry key="M10" value="19.683428951782023" />
+      <entry key="M15" value="28.762476330535804" />
+      <entry key="M30" value="52.97662355309991" />
+      <entry key="H1" value="89.6938131640809" />
+      <entry key="H2" value="145.0609347578608" />
+      <entry key="H4" value="252.36329814174422" />
+      <entry key="D1" value="906.2493204343666" />
+      <entry key="W1" value="1275.7701339521664" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="4.668032735001261E-239" />
-      <entry key="S2" value="2.6194709747361546E-60" />
-      <entry key="S5" value="1.5944101902598296E-24" />
-      <entry key="S10" value="1.5740469936401918E-12" />
-      <entry key="S30" value="1.9705994895913488E-4" />
-      <entry key="S60" value="0.02317313821826" />
-      <entry key="M2" value="0.25993025343097864" />
-      <entry key="M5" value="1.13783888922262" />
-      <entry key="M10" value="2.6432113483298174" />
-      <entry key="M15" value="5.555243481933072" />
-      <entry key="M30" value="18.889307530549793" />
-      <entry key="H1" value="45.61241143248058" />
-      <entry key="H2" value="92.62966834676169" />
-      <entry key="H4" value="179.04867250737118" />
-      <entry key="D1" value="573.5335895576667" />
-      <entry key="W1" value="773.081655102132" />
+      <entry key="MS500" value="4.404000638631873E-239" />
+      <entry key="S2" value="2.5816178822831445E-60" />
+      <entry key="S5" value="1.585153811950796E-24" />
+      <entry key="S10" value="1.5694712631567252E-12" />
+      <entry key="S30" value="1.9686881354638353E-4" />
+      <entry key="S60" value="0.023161897268757392" />
+      <entry key="M2" value="0.2598672016067141" />
+      <entry key="M5" value="1.137728478005373" />
+      <entry key="M10" value="2.643083102026557" />
+      <entry key="M15" value="5.555063790109337" />
+      <entry key="M30" value="18.88900202804764" />
+      <entry key="H1" value="45.61204257930419" />
+      <entry key="H2" value="92.62929381255708" />
+      <entry key="H4" value="179.04831052874636" />
+      <entry key="D1" value="573.5333963075371" />
+      <entry key="W1" value="773.0816178896766" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.036147053489100155" />
-      <entry key="MS500" value="0.5716867772318791" />
-      <entry key="S2" value="1.6465888634555468" />
-      <entry key="S5" value="2.87030153766914" />
-      <entry key="S10" value="3.711036347979996" />
-      <entry key="S30" value="4.506667047887365" />
-      <entry key="S60" value="4.808643668181728" />
-      <entry key="M2" value="5.681422838981256" />
-      <entry key="M5" value="10.600062235841335" />
-      <entry key="M10" value="21.303279313959624" />
-      <entry key="M15" value="33.29492421136144" />
-      <entry key="M30" value="70.84000355404186" />
-      <entry key="H1" value="134.27919367178737" />
-      <entry key="H2" value="236.66519781147858" />
-      <entry key="H4" value="430.3884689022947" />
-      <entry key="D1" value="1478.7703568300526" />
-      <entry key="W1" value="2047.849355097844" />
+      <entry key="MS100" value="0.7744418221917433" />
+      <entry key="MS500" value="1.4827894240670092" />
+      <entry key="S2" value="2.6083438995297366" />
+      <entry key="S5" value="3.8478324293922657" />
+      <entry key="S10" value="4.697341437527342" />
+      <entry key="S30" value="5.501325936795834" />
+      <entry key="S60" value="5.80582598032531" />
+      <entry key="M2" value="6.679802112293539" />
+      <entry key="M5" value="11.598936613397127" />
+      <entry key="M10" value="22.30219717835045" />
+      <entry key="M15" value="34.293814895901825" />
+      <entry key="M30" value="71.83884166386642" />
+      <entry key="H1" value="135.27809971164103" />
+      <entry key="H2" value="237.66423684781094" />
+      <entry key="H4" value="431.38759677404846" />
+      <entry key="D1" value="1479.7698582266257" />
+      <entry key="W1" value="2048.84925647603" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -136,29 +139,30 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;Spring Boot.CodeArenaApplication.executor&quot;: &quot;Run&quot;,
-    &quot;Spring Boot.SpringApplication.executor&quot;: &quot;Run&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/Cohorte 5/Documents/Isaac/CodeArena&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;reference.settingsdialog.IDE.editor.colors.com.intellij.openapi.options.colors.pages.GeneralColorsPage&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "Spring Boot.CodeArenaApplication.executor": "Run",
+    "Spring Boot.SpringApplication.executor": "Run",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/home/coder/Documentos/isaac/CodeArena",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "reference.settingsdialog.IDE.editor.colors.com.intellij.openapi.options.colors.pages.GeneralColorsPage"
   }
-}</component>
+}]]></component>
   <component name="RunManager">
     <configuration default="true" type="JetRunConfigurationType">
       <method v="2">
@@ -192,8 +196,7 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-30f59d01ecdd-34e2839f716b-intellij.indexing.shared.core-IU-262.9437.185" />
-        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.9437.185" />
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
       </set>
     </attachedChunks>
   </component>
