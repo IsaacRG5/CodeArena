@@ -1,0 +1,53 @@
+# ===== Secretos / variables de entorno =====
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ===== Maven / Gradle (Backend) =====
+target/
+build/
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+!**/.mvn/wrapper/maven-wrapper.jar
+
+# ===== Logs =====
+*.log
+logs/
+
+# ===== IntelliJ IDEA =====
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# ===== Eclipse / STS / NetBeans =====
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache/
+bin/
+nbproject/
+nbbuild/
+nbdist/
+
+# ===== VS Code =====
+.vscode/
+
+# ===== Frontend (por si lo agregas después) =====
+node_modules/
+dist/
+.next/
+.vite/
+
+# ===== Sistema operativo =====
+.DS_Store
+Thumbs.db
+
+# ===== Docker (datos locales) =====
+postgres_data/
