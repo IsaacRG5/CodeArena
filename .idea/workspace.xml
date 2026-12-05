@@ -4,11 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b0a876e7-7437-45af-bb66-d911ce2bf079" name="Changes" comment="feat: agregar controladores de Reto y Participacion&#10;&#10;- RetoController: crear reto, con validación @Future en la fecha límite&#10;- ParticipacionController: aceptar reto, enviar solución, aprobar y rechazar&#10;- El usuario se obtiene del JWT (Authentication), nunca del cuerpo de la petición&#10;- Aprobar/rechazar restringido a ADMIN con @PreAuthorize&#10;- Habilitar @EnableMethodSecurity en SecurityConfig">
-      <change afterPath="$PROJECT_DIR$/.idea/CodeArena.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+    <list default="true" id="b0a876e7-7437-45af-bb66-d911ce2bf079" name="Changes" comment="feat: agregar gitignore">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Backend/docker-compose.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/Backend/docker-compose.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Backend/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/Backend/src/main/resources/application.properties" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -53,7 +51,7 @@
   <component name="GithubPullRequestsUISettings">{
   &quot;selectedUrlAndAccountId&quot;: {
     &quot;url&quot;: &quot;https://github.com/IsaacRG5/CodeArena.git&quot;,
-    &quot;accountId&quot;: &quot;d0f9d5ec-ad84-48f7-8781-ae03371d9e2c&quot;
+    &quot;accountId&quot;: &quot;c619a978-446a-4078-bc74-a217e1082fb6&quot;
   }
 }</component>
   <component name="MavenImportPreferences">
@@ -69,61 +67,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.7744414892939848" />
-      <entry key="MS500" value="2.4668696402918147" />
-      <entry key="S2" value="3.3979321605089434" />
-      <entry key="S5" value="4.329150447886039" />
-      <entry key="S10" value="4.980157379566823" />
-      <entry key="S30" value="5.606785535705107" />
-      <entry key="S60" value="5.838957091833736" />
-      <entry key="M2" value="6.458541381949684" />
-      <entry key="M5" value="10.491896117252839" />
-      <entry key="M10" value="19.683428951782023" />
-      <entry key="M15" value="28.762476330535804" />
-      <entry key="M30" value="52.97662355309991" />
-      <entry key="H1" value="89.6938131640809" />
-      <entry key="H2" value="145.0609347578608" />
-      <entry key="H4" value="252.36329814174422" />
-      <entry key="D1" value="906.2493204343666" />
-      <entry key="W1" value="1275.7701339521664" />
+      <entry key="MS100" value="1.0000294952529059" />
+      <entry key="MS500" value="1.1645847562677656" />
+      <entry key="S2" value="2.802400931754159" />
+      <entry key="S5" value="4.580842330077216" />
+      <entry key="S10" value="5.607498766802035" />
+      <entry key="S30" value="6.487455161651689" />
+      <entry key="S60" value="6.782238520044955" />
+      <entry key="M2" value="7.435976712433846" />
+      <entry key="M5" value="10.917483710663374" />
+      <entry key="M10" value="19.082821294877863" />
+      <entry key="M15" value="27.787745816116363" />
+      <entry key="M30" value="52.048029198343954" />
+      <entry key="H1" value="89.71380063701989" />
+      <entry key="H2" value="146.30381576459038" />
+      <entry key="H4" value="254.3056261154974" />
+      <entry key="D1" value="910.1971670197692" />
+      <entry key="W1" value="1282.1554484481856" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="4.404000638631873E-239" />
-      <entry key="S2" value="2.5816178822831445E-60" />
-      <entry key="S5" value="1.585153811950796E-24" />
-      <entry key="S10" value="1.5694712631567252E-12" />
-      <entry key="S30" value="1.9686881354638353E-4" />
-      <entry key="S60" value="0.023161897268757392" />
-      <entry key="M2" value="0.2598672016067141" />
-      <entry key="M5" value="1.137728478005373" />
-      <entry key="M10" value="2.643083102026557" />
-      <entry key="M15" value="5.555063790109337" />
-      <entry key="M30" value="18.88900202804764" />
-      <entry key="H1" value="45.61204257930419" />
-      <entry key="H2" value="92.62929381255708" />
-      <entry key="H4" value="179.04831052874636" />
-      <entry key="D1" value="573.5333963075371" />
-      <entry key="W1" value="773.0816178896766" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="1.3252324673734443E-123" />
+      <entry key="S5" value="7.660047312380841E-50" />
+      <entry key="S10" value="3.450113556023381E-25" />
+      <entry key="S30" value="1.1881472424867209E-8" />
+      <entry key="S60" value="1.7993713499559591E-4" />
+      <entry key="M2" value="0.02290471038813091" />
+      <entry key="M5" value="0.43063365003638066" />
+      <entry key="M10" value="1.626093392738632" />
+      <entry key="M15" value="4.018329031815518" />
+      <entry key="M30" value="16.065240653852275" />
+      <entry key="H1" value="42.064781002916426" />
+      <entry key="H2" value="88.95449708258286" />
+      <entry key="H4" value="175.46075962581295" />
+      <entry key="D1" value="571.6019141929254" />
+      <entry key="W1" value="772.7091516129988" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.7744418221917433" />
-      <entry key="MS500" value="1.4827894240670092" />
-      <entry key="S2" value="2.6083438995297366" />
-      <entry key="S5" value="3.8478324293922657" />
-      <entry key="S10" value="4.697341437527342" />
-      <entry key="S30" value="5.501325936795834" />
-      <entry key="S60" value="5.80582598032531" />
-      <entry key="M2" value="6.679802112293539" />
-      <entry key="M5" value="11.598936613397127" />
-      <entry key="M10" value="22.30219717835045" />
-      <entry key="M15" value="34.293814895901825" />
-      <entry key="M30" value="71.83884166386642" />
-      <entry key="H1" value="135.27809971164103" />
-      <entry key="H2" value="237.66423684781094" />
-      <entry key="H4" value="431.38759677404846" />
-      <entry key="D1" value="1479.7698582266257" />
-      <entry key="W1" value="2048.84925647603" />
+      <entry key="MS100" value="0.9266161604116121" />
+      <entry key="MS500" value="1.1478301559854651" />
+      <entry key="S2" value="2.7934549919570424" />
+      <entry key="S5" value="4.575055360339475" />
+      <entry key="S10" value="5.603954738937101" />
+      <entry key="S30" value="6.486079982335071" />
+      <entry key="S60" value="6.781269993995501" />
+      <entry key="M2" value="7.45511611692639" />
+      <entry key="M5" value="11.336355149064623" />
+      <entry key="M10" value="20.69388189789979" />
+      <entry key="M15" value="31.788863730234077" />
+      <entry key="M30" value="68.09046531269789" />
+      <entry key="H1" value="131.7529718881385" />
+      <entry key="H2" value="235.2333461109622" />
+      <entry key="H4" value="429.7428518857091" />
+      <entry key="D1" value="1481.7862654874693" />
+      <entry key="W1" value="2054.8621058242743" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -139,30 +137,30 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.MCP Project settings loaded": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "Spring Boot.CodeArenaApplication.executor": "Run",
-    "Spring Boot.SpringApplication.executor": "Run",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "main",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "/home/coder/Documentos/isaac/CodeArena",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "reference.settingsdialog.IDE.editor.colors.com.intellij.openapi.options.colors.pages.GeneralColorsPage"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;Spring Boot.CodeArenaApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.SpringApplication.executor&quot;: &quot;Run&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/coder/Documentos/isaac/CodeArena&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;reference.settingsdialog.IDE.editor.colors.com.intellij.openapi.options.colors.pages.GeneralColorsPage&quot;
   }
-}]]></component>
+}</component>
   <component name="RunManager">
     <configuration default="true" type="JetRunConfigurationType">
       <method v="2">
@@ -226,7 +224,8 @@
     <MESSAGE value="feat: agregar RetoService&#10;&#10;- RetoService implementa CrearRetoUseCase&#10;- Valida que la categoría exista antes de crear el reto" />
     <MESSAGE value="feat: agregar ParticipacionService&#10;&#10;- Implementa AceptarRetoUseCase, EnviarSolucionUseCase, AprobarSolucionUseCase y RechazarSolucionUseCase&#10;- aprobarSolucion otorga experiencia al usuario y recalcula su nivel automáticamente" />
     <MESSAGE value="feat: agregar controladores de Reto y Participacion&#10;&#10;- RetoController: crear reto, con validación @Future en la fecha límite&#10;- ParticipacionController: aceptar reto, enviar solución, aprobar y rechazar&#10;- El usuario se obtiene del JWT (Authentication), nunca del cuerpo de la petición&#10;- Aprobar/rechazar restringido a ADMIN con @PreAuthorize&#10;- Habilitar @EnableMethodSecurity en SecurityConfig" />
-    <option name="LAST_COMMIT_MESSAGE" value="feat: agregar controladores de Reto y Participacion&#10;&#10;- RetoController: crear reto, con validación @Future en la fecha límite&#10;- ParticipacionController: aceptar reto, enviar solución, aprobar y rechazar&#10;- El usuario se obtiene del JWT (Authentication), nunca del cuerpo de la petición&#10;- Aprobar/rechazar restringido a ADMIN con @PreAuthorize&#10;- Habilitar @EnableMethodSecurity en SecurityConfig" />
+    <MESSAGE value="feat: agregar gitignore" />
+    <option name="LAST_COMMIT_MESSAGE" value="feat: agregar gitignore" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
